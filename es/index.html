@@ -240,13 +240,13 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
 @media(max-width:560px){.cel{width:46%}.mesa.amanecer .cel:nth-child(1){display:none}.mesa.amanecer .cel:nth-child(2){width:50%}.arbol{width:100%}.mesa{flex-wrap:wrap}}
 
 /* ---------- proceso ---------- */
-.pasos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,40px);margin-top:56px;counter-reset:p}
+.pasos{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(18px,2.2vw,32px);margin-top:56px;counter-reset:p}
 .pasos li{counter-increment:p;padding-top:22px;border-top:1px solid var(--tinta)}
 .pasos li::before{content:counter(p);font:300 44px/1 var(--serif);display:block;margin-bottom:22px;color:var(--gris)}
 .pasos h3{font-size:26px;line-height:1.15;margin-bottom:10px}
 .pasos p{color:var(--gris);font-size:16px}
 .pasos .lleva{color:var(--tinta);margin-top:12px;font-size:15px}
-@media(max-width:900px){.pasos{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.pasos{grid-template-columns:1fr 1fr}}
 @media(max-width:540px){.pasos{grid-template-columns:1fr}}
 
 /* ---------- sobre mí ---------- */
@@ -601,10 +601,8 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
   <div class="wrap">
     <a href="#top" class="marca"><img src="../img/logo.png" alt="" width="28" height="28">TangoScript</a>
     <nav class="nav-links" aria-label="Secciones">
-      <a href="#demo">Demo</a>
       <a href="#casos">Proyectos</a>
-      <a href="#ideas">Ideas</a>
-      <a href="#mapas">Mapas</a>
+      <a href="datos/">Datos</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#sobre-mi">Sobre mí</a>
     </nav>
@@ -618,10 +616,10 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
 </header>
 <div class="menu-panel" id="menu-panel" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Secciones">
   <nav aria-label="Secciones">
-      <a href="#demo">Demo</a>
       <a href="#casos">Proyectos</a>
+      <a href="datos/">Datos</a>
+      <a href="#demo">Demo</a>
       <a href="#ideas">Ideas</a>
-      <a href="#mapas">Mapas</a>
       <a href="#proceso">Cómo trabajo</a>
       <a href="#sobre-mi">Sobre mí</a>
     </nav>
@@ -727,8 +725,8 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
           <h3>De responder cada consulta a mano a un catálogo que contesta solo</h3>
           <p>Flujo inteligente en Make, conectado a WhatsApp, que encuentra el producto aunque esté mal escrito y manda el link de compra de la tienda o de Mercado Libre.</p>
           <div class="stack"><span>WhatsApp Business</span><span>Make</span><span>Shopify</span><span>Mercado Libre</span></div>
-          <div class="cifras-caso"><div><b>1.900+</b><span>mensajes procesados desde septiembre de 2026</span></div><div><b>2</b><span>canales de venta conectados: tienda y Mercado Libre</span></div><div><b>24/7</b><span>atención por WhatsApp, también fuera de horario</span></div></div>
-          <details><summary>Ver el caso completo</summary><dl class="star"><div><dt>Situación</dt><dd>La empresa recibe por WhatsApp consultas sobre semillas y fertilizantes, y vende por su tienda AgroVerde, Mercado Libre y distribuidores.</dd></div><div><dt>Desafío</dt><dd>Responder rápido sin que una persona conteste cada mensaje, llevar cada consulta al canal de compra correcto y no mandar nunca el link de otro producto.</dd></div><div><dt>Qué hice</dt><dd>Armé en Make un flujo conectado a WhatsApp Business con un motor de búsqueda propio: tolera errores de escritura, distingue variedades, envases y cajas, y cruza la tienda con Mercado Libre. Si piden un distribuidor, lo ubica por provincia y localidad desde una planilla que el cliente actualiza.</dd></div><div><dt>Resultado</dt><dd>Casi 2.000 mensajes procesados sin que nadie tenga que contestarlos a mano. Ante la duda, el flujo manda a la tienda antes que a un producto equivocado.</dd></div></dl></details>
+          <div class="cifras-caso"><div><b>1.700+</b><span>respuestas enviadas desde septiembre de 2026</span></div><div><b>2</b><span>canales de venta conectados: tienda y Mercado Libre</span></div><div><b>24/7</b><span>atención por WhatsApp, también fuera de horario</span></div></div>
+          <details><summary>Ver el caso completo</summary><dl class="star"><div><dt>Situación</dt><dd>La empresa recibe por WhatsApp consultas sobre semillas y fertilizantes, y vende por su tienda AgroVerde, Mercado Libre y distribuidores.</dd></div><div><dt>Desafío</dt><dd>Responder rápido sin que una persona conteste cada mensaje, llevar cada consulta al canal de compra correcto y no mandar nunca el link de otro producto.</dd></div><div><dt>Qué hice</dt><dd>Armé en Make un flujo conectado a WhatsApp Business con un motor de búsqueda propio: tolera errores de escritura, distingue variedades, envases y cajas, y cruza la tienda con Mercado Libre. Si piden un distribuidor, lo ubica por provincia y localidad desde una planilla que el cliente actualiza.</dd></div><div><dt>Resultado</dt><dd>Más de 1.700 respuestas enviadas sin que nadie tenga que contestarlas a mano. Ante la duda, el flujo manda a la tienda antes que a un producto equivocado.</dd></div></dl></details>
         </div>
         <div class="tarjeta-media amanecer">
           <button class="cel" data-full="../img/caso-bot-bienvenida.jpg"><img width="620" height="1343" src="../img/caso-bot-bienvenida.jpg" alt="Bienvenida del asistente con los canales de compra" loading="lazy"></button>
@@ -753,7 +751,7 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
       </article>
 
     </div>
-    <p class="rubros-links">Mirá cómo lo aplico por rubro: <a href="agro/">Agro</a> · <a href="consultorios/">Consultorios odontológicos</a>. Y una historia de datos: <a href="datos/">cuándo escriben los clientes</a>.</p>
+    <p class="rubros-links">Mirá cómo lo aplico por rubro: <a href="agro/">Agro</a> · <a href="consultorios/">Consultorios odontológicos</a>. Y una historia de datos real: <a href="datos/">a qué hora escriben los clientes de un bot de WhatsApp</a>.</p>
     <a class="sigue" href="#ideas">Ahora armá las ideas para tu negocio <span aria-hidden="true">&darr;</span></a>
   </div>
 </section>
@@ -815,6 +813,7 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
     <ol class="pasos">
       <li><h3>Diagnóstico</h3><p>Me contás cómo funciona tu negocio, dónde se te va el tiempo y qué decisiones te cuesta tomar.</p><p class="lleva">La primera charla es gratis. Te llevás una opinión honesta sobre si puedo ayudarte.</p></li>
       <li><h3>Orden</h3><p>Mapeo el proceso paso a paso, con el antes y el después: quién hace cada cosa, con qué herramienta y dónde se traba. Reviso los datos que ya generás. Definimos qué se automatiza, qué se simplifica y qué queda igual.</p><p class="lleva">Te llevás el mapa del proceso, lo que dicen tus datos y un presupuesto cerrado.</p></li>
+      <li><h3>Relato</h3><p>Convierto lo que dicen tus datos en una historia corta: qué pasa, por qué importa y qué conviene hacer. Con gráficos claros, para que se decida en una reunión.</p><p class="lleva">Te llevás un informe de una página que podés mostrar a tu equipo o a tu socio.</p></li>
       <li><h3>Automatización</h3><p>Construyo los flujos en Make o n8n y los probamos con casos reales.</p><p class="lleva">Te llevás las automatizaciones funcionando.</p></li>
       <li><h3>Acompañamiento</h3><p>Te explico cómo funciona todo, lo monitoreo y ajusto lo que haga falta.</p><p class="lleva">Te llevás documentación y soporte.</p></li>
     </ol>

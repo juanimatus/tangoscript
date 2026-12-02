@@ -240,13 +240,13 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
 @media(max-width:560px){.cel{width:46%}.mesa.amanecer .cel:nth-child(1){display:none}.mesa.amanecer .cel:nth-child(2){width:50%}.arbol{width:100%}.mesa{flex-wrap:wrap}}
 
 /* ---------- proceso ---------- */
-.pasos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,40px);margin-top:56px;counter-reset:p}
+.pasos{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(18px,2.2vw,32px);margin-top:56px;counter-reset:p}
 .pasos li{counter-increment:p;padding-top:22px;border-top:1px solid var(--tinta)}
 .pasos li::before{content:counter(p);font:300 44px/1 var(--serif);display:block;margin-bottom:22px;color:var(--gris)}
 .pasos h3{font-size:26px;line-height:1.15;margin-bottom:10px}
 .pasos p{color:var(--gris);font-size:16px}
 .pasos .lleva{color:var(--tinta);margin-top:12px;font-size:15px}
-@media(max-width:900px){.pasos{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.pasos{grid-template-columns:1fr 1fr}}
 @media(max-width:540px){.pasos{grid-template-columns:1fr}}
 
 /* ---------- sobre mí ---------- */
@@ -600,10 +600,8 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
   <div class="wrap">
     <a href="#top" class="marca"><img src="../img/logo.png" alt="" width="28" height="28">TangoScript</a>
     <nav class="nav-links" aria-label="Sections">
-      <a href="#demo">Demo</a>
       <a href="#casos">Projects</a>
-      <a href="#ideas">Ideas</a>
-      <a href="#mapas">Maps</a>
+      <a href="data/">Data</a>
       <a href="#proceso">How I work</a>
       <a href="#sobre-mi">About</a>
     </nav>
@@ -617,10 +615,10 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
 </header>
 <div class="menu-panel" id="menu-panel" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Sections">
   <nav aria-label="Sections">
-      <a href="#demo">Demo</a>
       <a href="#casos">Projects</a>
+      <a href="data/">Data</a>
+      <a href="#demo">Demo</a>
       <a href="#ideas">Ideas</a>
-      <a href="#mapas">Maps</a>
       <a href="#proceso">How I work</a>
       <a href="#sobre-mi">About</a>
     </nav>
@@ -726,8 +724,8 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
           <h3>From answering every question by hand to a catalog that replies on its own</h3>
           <p>A smart workflow in Make, connected to WhatsApp, that finds the product even when it’s misspelled and sends the purchase link from the store or Mercado Libre.</p>
           <div class="stack"><span>WhatsApp Business</span><span>Make</span><span>Shopify</span><span>Mercado Libre</span></div>
-          <div class="cifras-caso"><div><b>1,900+</b><span>messages handled since September 2026</span></div><div><b>2</b><span>sales channels connected: store and Mercado Libre</span></div><div><b>24/7</b><span>support on WhatsApp, after hours too</span></div></div>
-          <details><summary>See the full case</summary><dl class="star"><div><dt>Situation</dt><dd>The company gets questions about seeds and fertilizers on WhatsApp, and sells through its AgroVerde store, Mercado Libre and distributors.</dd></div><div><dt>Challenge</dt><dd>Reply fast without a person answering every message, send each request to the right place to buy, and never link the wrong product.</dd></div><div><dt>What I did</dt><dd>I built a Make workflow on WhatsApp Business with a custom search engine: it handles typos, tells apart varieties, sizes and bulk boxes, and matches the store against Mercado Libre. When someone asks for a distributor, it finds one by province and town from a spreadsheet the client keeps updated.</dd></div><div><dt>Result</dt><dd>Almost 2,000 messages handled without anyone replying by hand. When in doubt, the workflow points to the store rather than to the wrong product.</dd></div></dl></details>
+          <div class="cifras-caso"><div><b>1,700+</b><span>replies sent since September 2026</span></div><div><b>2</b><span>sales channels connected: store and Mercado Libre</span></div><div><b>24/7</b><span>support on WhatsApp, after hours too</span></div></div>
+          <details><summary>See the full case</summary><dl class="star"><div><dt>Situation</dt><dd>The company gets questions about seeds and fertilizers on WhatsApp, and sells through its AgroVerde store, Mercado Libre and distributors.</dd></div><div><dt>Challenge</dt><dd>Reply fast without a person answering every message, send each request to the right place to buy, and never link the wrong product.</dd></div><div><dt>What I did</dt><dd>I built a Make workflow on WhatsApp Business with a custom search engine: it handles typos, tells apart varieties, sizes and bulk boxes, and matches the store against Mercado Libre. When someone asks for a distributor, it finds one by province and town from a spreadsheet the client keeps updated.</dd></div><div><dt>Result</dt><dd>Over 1,700 replies sent without anyone answering by hand. When in doubt, the workflow points to the store rather than to the wrong product.</dd></div></dl></details>
         </div>
         <div class="tarjeta-media amanecer">
           <button class="cel" data-full="../img/caso-bot-bienvenida.jpg"><img width="620" height="1343" src="../img/caso-bot-bienvenida.jpg" alt="Assistant welcome message listing where to buy (in Spanish)" loading="lazy"></button>
@@ -752,7 +750,7 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
       </article>
 
     </div>
-    <p class="rubros-links">A data story: <a href="data/">when customers write</a>.</p>
+    <p class="rubros-links">A real data story: <a href="data/">what time customers write to a WhatsApp bot</a>.</p>
     <a class="sigue" href="#ideas">Now brainstorm ideas for your business <span aria-hidden="true">&darr;</span></a>
   </div>
 </section>
@@ -814,6 +812,7 @@ body.menu-abierto .nav .btn-claro{background:var(--tinta);color:var(--papel)}
     <ol class="pasos">
       <li><h3>Diagnosis</h3><p>You tell me how your business runs, where your time goes and which decisions are hard to make.</p><p class="lleva">The first call is free. You get an honest take on whether I can help.</p></li>
       <li><h3>Order</h3><p>I map the process step by step, before and after: who does what, with which tool and where it gets stuck. I review the data you already produce. We decide what gets automated, what gets simplified and what stays as is.</p><p class="lleva">You get a process map, what your data says and a fixed quote.</p></li>
+      <li><h3>Story</h3><p>I turn what your data says into a short story: what’s happening, why it matters and what to do. With clear charts, so a decision can be made in one meeting.</p><p class="lleva">You get a one-page report you can show your team or your partner.</p></li>
       <li><h3>Automation</h3><p>I build the workflows in Make or n8n and we test them with real cases.</p><p class="lleva">You get working automations.</p></li>
       <li><h3>Support</h3><p>I walk you through how it all works, monitor it and adjust what’s needed.</p><p class="lleva">You get documentation and support.</p></li>
     </ol>
