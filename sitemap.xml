@@ -18,4 +18,14 @@
   <url>
     <loc>https://tangoscript.studio/es/consultorios/</loc>
   </url>
+  <url>
+    <loc>https://tangoscript.studio/es/datos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tangoscript.studio/es/datos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tangoscript.studio/en/data/"/>
+  </url>
+  <url>
+    <loc>https://tangoscript.studio/en/data/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tangoscript.studio/es/datos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tangoscript.studio/en/data/"/>
+  </url>
 </urlset>
