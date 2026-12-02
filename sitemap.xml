@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://tangoscript.vercel.app/es/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tangoscript.vercel.app/es/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tangoscript.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tangoscript.vercel.app/en/"/>
+    <loc>https://tangoscript.studio/es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tangoscript.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tangoscript.studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tangoscript.studio/en/"/>
   </url>
   <url>
-    <loc>https://tangoscript.vercel.app/en/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://tangoscript.vercel.app/es/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tangoscript.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tangoscript.vercel.app/en/"/>
+    <loc>https://tangoscript.studio/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tangoscript.studio/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tangoscript.studio/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tangoscript.studio/en/"/>
   </url>
   <url>
-    <loc>https://tangoscript.vercel.app/es/agro/</loc>
+    <loc>https://tangoscript.studio/es/agro/</loc>
   </url>
   <url>
-    <loc>https://tangoscript.vercel.app/es/consultorios/</loc>
+    <loc>https://tangoscript.studio/es/consultorios/</loc>
   </url>
 </urlset>
